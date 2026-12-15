@@ -1,6 +1,6 @@
 ## Hola, soy Ryan
 
-Estudiante de Mercadeo en República Dominicana. Me interesa usar la inteligencia artificial para resolver problemas reales: automatizar tareas repetitivas, analizar información y crear herramientas pequeñas que ahorren tiempo.
+Estudiante de Marketing en República Dominicana. Me interesa usar la inteligencia artificial para resolver problemas reales: automatizar tareas repetitivas, analizar información y crear herramientas pequeñas que ahorren tiempo.
 
 ### En qué estoy trabajando
 

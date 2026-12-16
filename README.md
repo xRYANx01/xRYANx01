@@ -4,7 +4,7 @@ Estudiante de Marketing en República Dominicana. Me interesa usar la inteligenc
 
 ### En qué estoy trabajando
 
-- **Modo Juego**: app para optimizar una laptop para jugar. Estoy preparando una versión que se adapte a cualquier PC y la publicaré aquí para recibir comentarios.
+- **Game Mode Boost**: app para optimizar una laptop para jugar. Estoy preparando una versión que se adapte a cualquier PC y la publicaré aquí para recibir comentarios.
 - **Skills y automatizaciones para Claude**: flujos que combino y pruebo para marketing, contenido y productividad.
 
 ### Qué puedes esperar de mis repositorios
